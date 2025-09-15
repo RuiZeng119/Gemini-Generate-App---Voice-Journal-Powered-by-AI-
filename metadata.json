@@ -1,0 +1,7 @@
+{
+  "name": "Voice Journal AI",
+  "description": "A voice-powered journal that transcribes, refines, and reflects on your spoken entries.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
